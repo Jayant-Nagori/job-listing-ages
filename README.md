@@ -55,7 +55,7 @@ print(len(ages), sum(a >= 60 for a in ages), sum(a < 7 for a in ages))  # 23374 
 
 - **An old listing is not proof of a fake job.** Some roles are left open on purpose, and some are hard to fill.
 - **It is not the whole job market.** These are mostly technology and other large, international employers.
-- **Age is not the same as time spent open.** It runs from the published date. On Greenhouse, a job that was taken down for a while and put back up still counts from the date it was first published.
+- **Age is not the same as time spent open.** It runs from the published date. Greenhouse gives the day a job was first published. If the job was taken down for a while and put back up, its age can include that gap.
 - **One night's count catches more long-running listings than short ones,** because jobs that open and close quickly are easy to miss.
 - **It was the week before Christmas,** when fewer jobs are likely to be published than usual.
 - **Some jobs are older than they look.** An employer that posts the same role again as a new listing resets its date.
