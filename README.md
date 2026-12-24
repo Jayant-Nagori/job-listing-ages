@@ -22,7 +22,7 @@ The oldest was published in April 2019 and was still listed on the employer's ow
 
 | Column | Meaning |
 |---|---|
-| `full_days_open` | Whole days since the job was published. 0 means less than a day |
+| `days_since_published` | Whole days since the job was published. 0 means less than a day |
 | `salary_shown` | 1 if HiredLane could read a salary range from the listing, otherwise 0 |
 | `names_india` | 1 if the location names India (see the exact words below) |
 | `names_uk` | 1 if the location names the UK (see the exact words below) |
@@ -42,7 +42,7 @@ You can check the totals yourself:
 ```python
 import csv
 rows = list(csv.DictReader(open("job-listing-ages-2026-12-23.csv")))
-ages = [int(r["full_days_open"]) for r in rows]
+ages = [int(r["days_since_published"]) for r in rows]
 print(len(ages), sum(a >= 60 for a in ages), sum(a < 7 for a in ages))  # 23374 10864 1928
 ```
 
