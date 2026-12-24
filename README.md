@@ -4,6 +4,11 @@ On 23 December 2026, [HiredLane](https://hiredlane.com) read the open jobs on 14
 
 **About half were at least 54 days old. 46% were at least 60 days old, and one in three at least 90. 8% were from the last week.**
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="ages-dark.png">
+  <img src="ages-light.png" width="860" alt="Bar chart of 23,374 open jobs by days since they were published. Less than 7 days: 1,928, 8%. 7 to 29 days: 5,621, 24%. 30 to 59 days: 4,961, 21%. 60 to 89 days: 3,067, 13%. 90 to 179 days: 4,626, 20%. 180 days to a year: 2,106, 9%. A year or more: 1,065, 5%. Together, 10,864 jobs, 46%, were at least 60 days old.">
+</picture>
+
 | | All listings | Naming India | Naming the UK |
 |---|--:|--:|--:|
 | Open listings | 23,374 | 675 | 1,215 |
@@ -59,7 +64,7 @@ print(len(ages), sum(a >= 60 for a in ages), sum(a < 7 for a in ages))  # 23374 
 
 ## Using it
 
-Free to use, share and adapt with credit, under [CC BY 4.0](LICENSE). Suggested credit:
+Free to use, share and adapt with credit, under [CC BY 4.0](LICENSE). That includes the chart, in a [light](ages-light.png) and a [dark](ages-dark.png) version. Suggested credit:
 
 > Data: HiredLane (hiredlane.com), 23,374 open listings on 143 employers' own job boards, 23 December 2026
 
