@@ -70,4 +70,4 @@ Free to use, share and adapt with credit, under [CC BY 4.0](LICENSE). That inclu
 
 For a question, a correction or another breakdown, [open an issue](../../issues).
 
-HiredLane made this. It is a free site that shows how old each job listing is and checks a resume against a job description.
+HiredLane made this. It is a job search site with a free plan and a paid plan. It shows when each job was published, and gives each job a risk score that goes up with age. That score is an estimate, and it was not used in this count.
